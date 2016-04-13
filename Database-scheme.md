@@ -30,3 +30,15 @@ CREATE TABLE IF NOT EXISTS `door_meta` (
   UNIQUE KEY `unique_negi_meta_on_name` (`name`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 ```
+
+## word
+```sql
+CREATE TABLE IF NOT EXISTS word (
+  id int(11) NOT NULL AUTO_INCREMENT,
+  name varchar(255) NOT NULL,
+  count int(11) DEFAULT 0,
+  timestamp datetime DEFAULT CURRENT_TIMESTAMP,
+  PRIMARY KEY (id),
+  KEY index_word_on_timestamp (timestamp)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+```
