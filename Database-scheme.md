@@ -18,3 +18,15 @@ CREATE TABLE IF NOT EXISTS browsing (
   KEY index_browsing_history_on_src_ip (src_ip)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8
 ```
+
+## door_meta
+
+```sql
+CREATE TABLE IF NOT EXISTS `door_meta` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `name` varchar(255) NOT NULL,
+  `value` text,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `unique_negi_meta_on_name` (`name`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+```
