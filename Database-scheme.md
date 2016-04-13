@@ -37,8 +37,8 @@ CREATE TABLE IF NOT EXISTS word (
   id int(11) NOT NULL AUTO_INCREMENT,
   name varchar(255) NOT NULL,
   count int(11) DEFAULT 0,
-  timestamp datetime DEFAULT CURRENT_TIMESTAMP,
+  timestamp created_at DEFAULT CURRENT_TIMESTAMP,
   PRIMARY KEY (id),
-  KEY index_word_on_timestamp (timestamp)
+  KEY index_word_on_created_at (created_at)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 ```
