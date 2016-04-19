@@ -19,7 +19,7 @@ CREATE TABLE IF NOT EXISTS browsing (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8
 ```
 
-## door_meta
+## meta
 
 ```sql
 CREATE TABLE IF NOT EXISTS `meta` (
