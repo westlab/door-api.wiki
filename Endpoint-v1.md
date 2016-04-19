@@ -1,4 +1,4 @@
-All endpoints has prefix `/v1`.
+All endpoints have prefix `/v1`.
 
 
 | method | endpoint            | description                  | 
