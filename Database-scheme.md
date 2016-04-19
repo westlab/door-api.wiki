@@ -59,7 +59,7 @@ CREATE TABLE IF NOT EXISTS word (
 --   stream_id int(20) NOT NULL,
 --   rule_id int(11) NOT NULL,
 --   rule varchar(255) NOT NULL,
---   timestamp datetime NOT NULL
+--   timestamp timestamp NOT NULL
 --   data text,
 --   PRIMARY KEY (id)
 -- ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
