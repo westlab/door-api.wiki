@@ -10,6 +10,21 @@ All endpoints has prefix `/v1`.
 | GET    | /domain_rank        | Return domain ranking        | 
 | GET    | /stat               | Return statistic information | 
 
+## /browsings
+Return browsing history
+
+#### Params
+
+#### Example
+
+
+## /browsing_histogram
+Return browsing histogram
+
+#### Params
+
+#### Example
+
 
 ## /word_rank
 word ranking
@@ -39,6 +54,76 @@ word ranking
   },
   {
     "name": "bar",
+    "count": 4
+  }
+]
+```
+
+
+
+## /domain_rank
+domain ranking
+
+### Params
+
+| name | description                                                     | 
+|------|-----------------------------------------------------------------| 
+| size | The number of result | 
+
+
+### Example
+```json
+
+[
+  {
+    "name": "google.com",
+    "count": 138
+  },
+  {
+    "name": "yahoo.com",
+    "count": 15
+  },
+  {
+    "name": "amazon.com",
+    "count": 4
+  },
+  {
+    "name": "ifttt.com",
+    "count": 4
+  }
+]
+```
+
+
+
+## /ip_rank
+src ip ranking
+
+### Params
+
+| name | description                                                     | 
+|------|-----------------------------------------------------------------| 
+| size | The number of result | 
+
+
+### Example
+```json
+
+[
+  {
+    "name": "1.1.1.1",
+    "count": 138
+  },
+  {
+    "name": "22.2.2.2",
+    "count": 15
+  },
+  {
+    "name": "12.122.22.2",
+    "count": 4
+  },
+  {
+    "name": "3.4.4.4",
     "count": 4
   }
 ]
