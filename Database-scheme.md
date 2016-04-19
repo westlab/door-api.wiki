@@ -22,7 +22,7 @@ CREATE TABLE IF NOT EXISTS browsing (
 ## door_meta
 
 ```sql
-CREATE TABLE IF NOT EXISTS `door_meta` (
+CREATE TABLE IF NOT EXISTS `meta` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
   `name` varchar(255) NOT NULL,
   `value` text,
