@@ -9,13 +9,15 @@ CREATE TABLE IF NOT EXISTS browsing (
   dst_port int(11) NOT NULL,
   timestamp datetime NOT NULL,
   title text,
+  domain varchar(255)
   url text,
   created_at datetime DEFAULT CURRENT_TIMESTAMP,
   browsing_time float,
   download int(11),
   PRIMARY KEY (id),
-  KEY index_browsing_history_on_timestamp (timestamp),
-  KEY index_browsing_history_on_src_ip (src_ip)
+  KEY index_browsing_on_timestamp (timestamp),
+  KEY index_browsing_on_src_ip (src_ip),
+  KEY index_browsing_on_domain (domain)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8
 ```
 
