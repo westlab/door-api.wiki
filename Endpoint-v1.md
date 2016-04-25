@@ -3,19 +3,39 @@ All endpoints have prefix `/v1`.
 
 | method | endpoint            | description                  | 
 |--------|---------------------|------------------------------| 
-| GET    | /browsings          | Return browsing history      | 
+| POST    | /browsings          | Create a browsing histories      | 
+| GET    | /browsings          | Return browsing histories      | 
+| GET    | /browsings/:id          | Return a browsing history      | 
+| PUT    | /browsings/:id          | Update a browsing history      | 
+| DELETE    | /browsings/:id          | Delete a browsing history      | 
 | GET    | /btowsing_histogram | Return histogram of browsing | 
 | GET    | /ip_rank            | Return IP ranking            | 
 | GET    | /word_rank          | Return Word ranking          | 
 | GET    | /domain_rank        | Return domain ranking        | 
 | GET    | /stat               | Return statistic information | 
 
-## /browsings
+## GET /browsings
 Return browsing history
 
 #### Params
 
+| name | description                                                     | 
+|------|-----------------------------------------------------------------| 
+| size | The number of the result of browsing | 
 #### Example
+
+```
+```
+
+## GET /browsings
+
+### Params
+None
+
+### Example
+
+```
+```
 
 
 ## /browsing_histogram
@@ -68,7 +88,7 @@ domain ranking
 
 | name | description                                                     | 
 |------|-----------------------------------------------------------------| 
-| size | The number of result | 
+| size | The number of the result | 
 
 
 ### Example
