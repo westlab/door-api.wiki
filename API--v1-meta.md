@@ -46,7 +46,7 @@ GET /meta/doo-version
   }
 ```
 
-## PUT /meta/:name
+## POST /meta/:name
 
 #### Params
 None
