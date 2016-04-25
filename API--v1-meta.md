@@ -6,3 +6,104 @@
 | PUT    | /meta/:name               | Return update meta |
 |POST     | /meta                 | Create meta   |
 |DELETE| /meta/:name           | Delete a meta           |
+
+
+## GET /meta
+
+#### Params
+None
+
+#### Example
+
+```
+[
+  {
+    "name": "door-last-update",
+    "value": "2016/04/01 00:00:00"
+  },
+  {
+    "name": "door-version",
+    "value": "1.0"
+  }
+]
+```
+
+
+## GET /meta/:name
+
+#### Params
+None
+
+
+#### Example
+
+```
+GET /meta/doo-version
+
+  {
+    "name": "door-version",
+    "value": "1.0"
+  }
+```
+
+## PUT /meta/:name
+
+#### Params
+None
+
+
+#### Example
+
+```
+POST /meta
+
+Request:
+  {
+    "name": "door-version-new",
+    "value": "2.0"
+  }
+
+Response:
+  {
+    "name": "door-version-new",
+    "value": "2.0"
+  }
+```
+
+## PUT /meta/:name
+
+#### Params
+None
+
+
+#### Example
+
+```
+PUT /meta/doo-version
+
+Request:
+  {
+    "name": "door-version",
+    "value": "2.0"
+  }
+
+Response:
+  {
+    "name": "door-version",
+    "value": "2.0"
+  }
+```
+
+
+## DELETE /meta/:name
+
+#### Params
+None
+
+
+#### Example
+
+```
+DELETE /meta/doo-version
+
+```
