@@ -16,14 +16,18 @@ None
 #### Example
 
 ```
+GET /v1/meta
+
 [
   {
     "name": "door-last-update",
-    "value": "2016/04/01 00:00:00"
+    "value": "2016/04/01 00:00:00",
+    "created_at":"2016/04/01 00:00:00"
   },
   {
     "name": "door-version",
-    "value": "1.0"
+    "value": "1.0",
+    "created_at":"2016/04/01 00:00:00"
   }
 ]
 ```
@@ -42,7 +46,8 @@ GET /meta/doo-version
 
   {
     "name": "door-version",
-    "value": "1.0"
+    "value": "1.0",
+     "created_at":"2016/04/01 00:00:00"
   }
 ```
 
@@ -66,7 +71,8 @@ Request:
 Response:
   {
     "name": "door-version-new",
-    "value": "2.0"
+    "value": "2.0",
+    "created_at":"2016/04/01 00:00:00"
   }
 ```
 
@@ -90,7 +96,8 @@ Request:
 Response:
   {
     "name": "door-version",
-    "value": "2.0"
+    "value": "2.0",
+     "created_at":"2016/04/01 00:00:00"
   }
 ```
 
