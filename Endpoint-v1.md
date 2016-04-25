@@ -8,6 +8,11 @@ All endpoints have prefix `/v1`.
 | GET    | /browsings/:id          | Return a browsing history      | 
 | PUT    | /browsings/:id          | Update a browsing history      | 
 | DELETE    | /browsings/:id          | Delete a browsing history      | 
+| GET    | /meta               | Return all meta |         
+| GET    | /meta/:name               | Return a meta |
+| PUT    | /meta/:name               | Return update meta |
+|POST     | /meta                 | Create meta   |
+|DELETE| /meta/:name           | Delete a meta           |
 | GET    | /btowsing_histogram | Return histogram of browsing | 
 | GET    | /ip_rank            | Return IP ranking            | 
 | GET    | /word_rank          | Return Word ranking          | 
