@@ -27,7 +27,7 @@ Return browsing history
 ```
 ```
 
-## GET /browsings
+## GET /browsings/:id
 
 ### Params
 None
@@ -38,7 +38,27 @@ None
 ```
 
 
-## /browsing_histogram
+## PUT /browsings/:id
+
+### Params
+None
+
+### Example
+
+```
+```
+
+## DELETE /browsings/:id
+
+### Params
+None
+
+### Example
+
+```
+```
+
+## GET /browsing_histogram
 Return browsing histogram
 
 #### Params
@@ -46,7 +66,7 @@ Return browsing histogram
 #### Example
 
 
-## /word_rank
+## GET /word_rank
 word ranking
 
 ### Params
@@ -81,7 +101,7 @@ word ranking
 
 
 
-## /domain_rank
+## GET /domain_rank
 domain ranking
 
 ### Params
@@ -116,14 +136,14 @@ domain ranking
 
 
 
-## /ip_rank
+## GET /ip_rank
 src ip ranking
 
 ### Params
 
 | name | description                                                     | 
 |------|-----------------------------------------------------------------| 
-| size | The number of result | 
+| size | The number of the result | 
 
 
 ### Example
