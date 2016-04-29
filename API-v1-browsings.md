@@ -19,6 +19,7 @@ Return browsing history
 | name | description                                                     | 
 |------|-----------------------------------------------------------------| 
 | size | The number of the result of browsing | 
+| q | The query for searching browsing. | 
 #### Example
 
 ```
